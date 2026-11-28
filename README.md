@@ -36,7 +36,7 @@ scripts/ci/run_tests_with_coverage.sh
 - Weekly Rhythm widget chart bounds are covered by `WidgetLayoutMetricsTests`.
 - Coverage threshold can be overridden per run:
   - `MIN_COVERAGE=55 scripts/ci/run_tests_with_coverage.sh`
-- CI runs automatically on `main` and `codex/**` pushes and on every pull request (`.github/workflows/ios-tests.yml`).
+- The previously cited workflow `.github/workflows/ios-tests.yml` is not present in `.github/workflows/`, so automatic CI on `main`, `codex/**` pushes and pull requests is not configured in this tree. Run the tests locally with the `xcodebuild` and `scripts/ci/run_tests_with_coverage.sh` commands above.
 
 **Permissions**
 - Calendar access (EventKit).

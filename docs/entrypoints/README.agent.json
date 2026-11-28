@@ -10,8 +10,8 @@
   },
   "source": {
     "path": "README.md",
-    "sha256": "4d5802dbab9ca6090f62977388bb776406e869d0bcd48c691c27890f5f4f0ab9",
-    "bytes": 2787,
+    "sha256": "68191ac0806604deec551b3da3c2464215a25c241f29e4ef164a6ea420db3aff",
+    "bytes": 2973,
     "line_count": 67,
     "encoding": "utf-8",
     "language": "en"
@@ -216,11 +216,10 @@
       "raw": "\n"
     },
     {
-      "id": "b000021",
       "kind": "list",
       "start_line": 34,
       "end_line": 39,
-      "raw": "- `scripts/ci/run_tests_with_coverage.sh` executes tests with code coverage and applies a minimum coverage gate. Xcode build outputs use `build/`; result bundles use `resources/.state/test-results/`.\n- Journal changes are covered by Pulse view rendering tests and WidgetSnapshot legacy decode coverage.\n- Weekly Rhythm widget chart bounds are covered by `WidgetLayoutMetricsTests`.\n- Coverage threshold can be overridden per run:\n  - `MIN_COVERAGE=55 scripts/ci/run_tests_with_coverage.sh`\n- CI runs automatically on `main` and `codex/**` pushes and on every pull request (`.github/workflows/ios-tests.yml`).\n",
+      "raw": "- `scripts/ci/run_tests_with_coverage.sh` executes tests with code coverage and applies a minimum coverage gate. Xcode build outputs use `build/`; result bundles use `resources/.state/test-results/`.\n- Journal changes are covered by Pulse view rendering tests and WidgetSnapshot legacy decode coverage.\n- Weekly Rhythm widget chart bounds are covered by `WidgetLayoutMetricsTests`.\n- Coverage threshold can be overridden per run:\n  - `MIN_COVERAGE=55 scripts/ci/run_tests_with_coverage.sh`\n- The previously cited workflow `.github/workflows/ios-tests.yml` is not present in `.github/workflows/`, so automatic CI on `main`, `codex/**` pushes and pull requests is not configured in this tree. Run the tests locally with the `xcodebuild` and `scripts/ci/run_tests_with_coverage.sh` commands above.\n",
       "items": [
         {
           "marker": "-",
@@ -249,10 +248,11 @@
         },
         {
           "marker": "-",
-          "text": "CI runs automatically on `main` and `codex/**` pushes and on every pull request (`.github/workflows/ios-tests.yml`).",
+          "text": "The previously cited workflow `.github/workflows/ios-tests.yml` is not present in `.github/workflows/`, so automatic CI on `main`, `codex/**` pushes and pull requests is not configured in this tree. Run the tests locally with the `xcodebuild` and `scripts/ci/run_tests_with_coverage.sh` commands above.",
           "checked": null
         }
-      ]
+      ],
+      "id": "b000021"
     },
     {
       "id": "b000022",
@@ -479,7 +479,15 @@
     }
   ],
   "indexes": {
-    "directive_candidates": [],
+    "directive_candidates": [
+      {
+        "block_id": "b000006",
+        "line": 7,
+        "text": "- Calendar and Reminders timeline views (read-only).",
+        "basis": "lexical_match",
+        "context": "list"
+      }
+    ],
     "commands": [
       {
         "block_id": "b000012",
@@ -528,7 +536,7 @@
     "tables": []
   },
   "provenance": {
-    "generator": "workspace-docs",
+    "generator": "codex-document-projection",
     "version": "1.0.0",
     "profile": "lossless-blocks-v1",
     "derived": true

@@ -13,22 +13,22 @@
     {
       "document_id": "urn:iisacc:document:d885085d3404061a91231e43a485e35da2b6cfe2ac10d5648c2e6f972c0f08ed",
       "source": "AGENT.md",
-      "agent_json": "docs/entrypoints/AGENT.agent.json",
+      "agent_json": "docs/Entrypoints/AGENT.agent.json",
       "source_sha256": "44882fff739602e2c4771411212638c06e47c941567381f04116b72bafb1fed6",
       "role": "instructions"
     },
     {
       "document_id": "urn:iisacc:document:17fc26ca8a15034c6c4ba23a55817b3f4181e87459c61e8cf4f593ae64f57949",
       "source": "AGENTS.md",
-      "agent_json": "docs/entrypoints/AGENTS.agent.json",
+      "agent_json": "docs/Entrypoints/AGENTS.agent.json",
       "source_sha256": "826aa4109dd5d4515b8ef7be1f56e318ea80fe241e66ddaed44d320befbefe2a",
       "role": "compatibility"
     },
     {
       "document_id": "urn:iisacc:document:44cb8b9292fe99d584e70ba9e0df391aabb794d94769cc6f9145688b8eeffe07",
       "source": "README.md",
-      "agent_json": "docs/entrypoints/README.agent.json",
-      "source_sha256": "4d5802dbab9ca6090f62977388bb776406e869d0bcd48c691c27890f5f4f0ab9",
+      "agent_json": "docs/Entrypoints/README.agent.json",
+      "source_sha256": "68191ac0806604deec551b3da3c2464215a25c241f29e4ef164a6ea420db3aff",
       "role": "overview"
     },
     {
@@ -42,7 +42,7 @@
       "document_id": "urn:iisacc:document:cf08b770476286fbfccac6d71b72589e00d3eaccbb30ee0ad7d8827df3f8c42a",
       "source": "docs/README.md",
       "agent_json": "docs/README.agent.json",
-      "source_sha256": "54f445ce18f54ccd2223faadfbd00d5c06c08aab46172aaeaec2cbc9ba348ce4",
+      "source_sha256": "512c07c0934b1d6c6b98622099ca92a52cbd2110172e3e571778fda01022d7aa",
       "role": "overview"
     },
     {
@@ -56,7 +56,7 @@
       "document_id": "urn:iisacc:document:d07d12a59d37b191dbd6e00e0b59b122cf13fdb962a56fd2756edb5405e767c3",
       "source": "docs/documentation-structure.md",
       "agent_json": "docs/documentation-structure.agent.json",
-      "source_sha256": "a4d34efe88033d8c9ef14a90ca22374a160ae98a298f612af873098b977e7707",
+      "source_sha256": "6eea80170e00f0b2f334db4fe1ad677980be23b813b3e7f8ac6f86c066b0f367",
       "role": "guide"
     }
   ],
@@ -68,7 +68,7 @@
     "source_authority": "markdown"
   },
   "provenance": {
-    "generator": "workspace-docs",
+    "generator": "codex-document-projection",
     "version": "1.0.0",
     "profile": "lossless-blocks-v1",
     "derived": true
